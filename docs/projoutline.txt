@@ -1,0 +1,15 @@
+outline
+
+This is the outline for my Math 450 modeling project, spring 2025. I intend to model the behavior of neutrons (fast and/or slow moving) inside a nuclear reactor. I must research the following: 
+
+types of nuclear reactors
+	generations, geometries, size/scale
+components of a nuclear power plant
+components inside a reactor
+periodic table of the elements
+	particularly: uranium, plutonium, xenon, carbon, hydrogen, "transuranic elements"
+fission processs
+probabilistic risk assessment
+monte carlo simulatons
+the big three accidents: Chernobyl, Three Mile Island, Fukushima 
+Neutron flux

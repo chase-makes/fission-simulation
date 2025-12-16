@@ -1,0 +1,63 @@
+On fission 
+Nuclear fission is the physical process by which energy is transferred from the nuclear force binding atoms into
+entropic heat energy. This energy release can be massive, provided a chain reaction can be sustained. In the atomic
+age we have two primary uses for nuclear fission: electric energy generation and massive weapon deployment. 
+While these two purposes lie quite opposite one another in the spectrum of human endeavor, the physical processes 
+underlying both are the same. 
+
+When a neutron with appropriate speed collides with the nucleus of a heavy atom (usually uranium, thorium, or
+ plutonium), there is some chance this collision results in a fission event, in which the core of the uranium
+atom is split, resulting in two lighter atoms and the release of some neutrons. For every one neutron exciting
+a fission event, between two and four are released into the system. This fact is crucial in understanding the nature
+of chain reactions-- which, vitally, must be sustained to produce meaningful energy. A sustained reaction is what 
+defines the criticality of a reactor core. What we call critical mass is the minimum amount of fissile material 
+required which will allow a fission environment to reach, and then exceed, criticality. When a fission environment exceeds criticality it is 
+called supercritical. It is important to understand that supercriticality is associated with an exponentical increase
+in neutron population. On the other side, if a fission environment cannot sustain chain reactions, it does not 
+reach criticality, and thus the neutron population exponentially decays to zero. This is called subcriticality.  
+
+Herein lies the difference between a nuclear reactor and a nuclear bomb. The weapon aims to quickly produce an 
+uncontrolled reaction, in order to maximize explosive potential. A reactor core needs the chain reaction to produce
+energy, but it needs to sustain the chain reaction in as stable and controlled a manner as possible. In effect, we 
+do not want the core of a reactor to reach supercriticality, or for that matter, subcriticality, instead we want to 
+approximate that critical condition in perpetuity, which requires a sort of balancing act. Control rods, which 
+absorb neutrons, can be introduced in the reactor core if the neutron growth rate gets too exciting. Additional fuel
+rods can be introduced to ramp up neutron production in a reactor which is operating subcritical. It is this management
+of the neutron population, and thus the chain reactions from fission, which keep a nuclear power plant up and running
+for decades. 
+
+From the above background information, we can gather important information to build our model. It would seem that 
+the behavior of neutrons will be far and away the most important aspect of our model. Indeed, in reactor physics, 
+the neutron transport equation is a complex equation which perfectly describes all neutron behavior, from
+birth, to death, to angular direction, to speed, inside some reactor volume. It just so happens, that this complicated
+expression simplfies beautifully into a shockingly effective approximation which is called the neutron diffusion 
+equation. 
+
+[insert]
+
+This partial differential equation is exactly the heat equation, and that is because neutron behavior can be 
+described by Fick's Law of Diffusion, which models the flow of substances from high concentration areas to low 
+concentration areas-- precisely how heat flows. Suddenly, this very complicated physical process has been reduced
+to one of the simplest, most intuitive, partial differential equations. 
+While the model we build will be different, we will take time now to examine this equation to get a better feel for 
+the process. 
+D is our diffusion coefficient. k is the net birth rate of neutrons, k-effective is the effective multiplication 
+factor. 
+If k-eff > 1  -> population growth
+if k-eff = 1 -> steady/critical 
+if k-eff < 1 -> population decay
+(~2 pages)
+
+Building our model
+
+The model we aim to build will incorporate three important concepts from class: describing Brownian motion with a 
+random walk, dealing with probability distributions -- in particular the Piosson process and its associated 
+memorylessness,and Monte Carlo simulation. The goal is to model a neutron's movement through a reactor environment 
+via a random walk model, then to implement an approximation of a fission event not by colliding the neurton with
+ some other element of the model, but by using probability to split the walk into some greater number of walks, thus simulating the
+neutron population growth from a fission event. Then, we will allow the neutron population to shrink in two ways: 
+first by imposing a reactor geometry and allowing neutrons to escape, second by simulating absorption by a control 
+element, much in the same way we modelled fission. We will allow some number n time steps, and all the while keep 
+track of the neutron gains and losses. Importantly, our k-effective term will be gains over losses, and will allow
+us to identify whether our reactor environment is supercritical or subcritical. 
+

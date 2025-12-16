@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modeling Fission Inside a Reactor: A Tutorial Process</title>
+</head>
+<body>
+
+    <header>
+        <h1>Modeling Fission Inside a Reactor: A Tutorial Process</h1>
+    </header>
+
+    <section>
+        <h2>Background</h2>
+        <h3>What is a nuclear reactor?</h3>
+        <p><!-- Content for What is a nuclear reactor? --></p>
+
+        <h3>The Fission Process</h3>
+        <p><!-- Content for The Fission Process --></p>
+
+        <h3>Chemistry Crash Course</h3>
+        <p><!-- Content for Chemistry Crash Course --></p>
+    </section>
+
+    <section>
+        <h2>Brainstorming a Model</h2>
+        <h3>Generating a Random Walk</h3>
+        <p><!-- Content for Generating a Random Walk --></p>
+
+        <h3>Monte Carlo Simulation</h3>
+        <p><!-- Content for Monte Carlo Simulation --></p>
+
+        <h3>Adding Complexity</h3>
+        <p><!-- Content for Adding Complexity --></p>
+
+        <h3>How Many Steps Until a Collision Event?</h3>
+        <p><!-- Content for How Many Steps Until a Collision Event? --></p>
+    </section>
+
+    <section>
+        <h2>The Differential Equation</h2>
+        <h3>Why does the heat equation model neutron flux?</h3>
+        <p><!-- Content for Why does the heat equation model neutron flux? --></p>
+
+        <h3>Term-by-term</h3>
+        <p><!-- Content for Term-by-term --></p>
+
+        <h3>Reactor Geometries & The Laplacian</h3>
+        <p><!-- Content for Reactor Geometries & The Laplacian --></p>
+    </section>
+
+    <section>
+        <h2>The Final Model</h2>
+        <p><!-- Content for The Final Model --></p>
+    </section>
+
+</body>
+</html>
